@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordex: takıldığın kelimeyi işaretle, unutma</title>
+<meta name="description" content="TYT ve YKS'ye hazırlananlar için Türkçe kelime çalışma uygulaması. Takıldığın kelimeyi eklersin, Wordex doğru zamanda yeniden sorar.">
+<meta property="og:title" content="Wordex: takıldığın kelimeyi işaretle">
+<meta property="og:description" content="TYT ve YKS için Türkçe kelime çalışma uygulaması.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top"><a class="brand" href="#"><img src="icon.svg" alt="" width="36" height="36">Wordex</a><nav><a href="#nasil">Nasıl çalışır</a></nav></header>
+<main>
+  <section class="wrap hero">
+    <h1>Bu paragrafta hangi kelimeye takıldın?</h1>
+    <p class="lead">Altı çizili kelimelerden birine dokun. Wordex anlamını gösterir, sonra da sorar.</p>
+  </section>
+  <section class="wrap reader">
+    <p class="text" id="text">Yazarın son romanı ilk bakışta <button>sıradan</button> bir aile öyküsü gibi okunuyor. Oysa her bölümde <button>örtük</button> bir hesaplaşma var ve okur bunu ancak satır aralarında seziyor. Anlatım <button>yalın</button>, cümleler kısa; yine de geriye <button>kalıcı</button> bir <button>izlenim</button> kalıyor. Eleştirmenlerin bir bölümü kitabı fazla <button>tekdüze</button> bulsa da bu yargının güçlü bir <button>gerekçe</button> taşıdığını söylemek zor.</p>
+    <aside class="card" id="card" aria-live="polite"><p class="wait">Seçtiğin kelimenin anlamı burada görünecek.</p></aside>
+  </section>
+
+  <section class="after" id="nasil">
+    <div class="wrap two">
+      <h2>Bildiğini seyrek, bilmediğini sık sorar</h2>
+      <div>
+        <p>Her cevaptan sonra Wordex o kelimeyi ne zaman unutmaya başlayacağını hesaplar ve tekrarı o güne koyar. Bunun için FSRS adlı açık bir aralıklı tekrar yöntemini kullanır.</p>
+        <p>Aynı kelime her seferinde farklı biçimde gelir: anlamını seçersin, tanımdan kelimeyi bulursun, cümledeki boşluğu doldurursun, eş ya da zıt anlamlısını ararsın.</p>
+        <p>Tahmin ettiğinde bunu işaretleyebilirsin. Şansla bulunan doğru cevap, öğrenilmiş sayılmaz.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap lists">
+    <h2>109 kelime hazır, gerisini sen eklersin</h2>
+    <dl>
+      <div><dt>Temel kavramlar</dt><dd>olgu, sav, çelişki, çıkarım, nesnel…</dd></div>
+      <div><dt>Paragraf</dt><dd>bağlam, varsayım, öngörü, ölçüt, ima…</dd></div>
+      <div><dt>Niteleyen sözcükler</dt><dd>somut, yetkin, ender, ivedi, edilgin…</dd></div>
+      <div><dt>Edebiyat</dt><dd>redif, imge, hiciv, nesir, üslup…</dd></div>
+      <div><dt>Felsefe ve bilim</dt><dd>kuram, erdem, tümevarım, ütopya, süreç…</dd></div>
+    </dl>
+    <p>Listede olmayan kelimeyi kendi tanımın ve örnek cümlenle eklersin. Tanımlar bu uygulama için yazıldı, resmî bir sözlükten alınmadı.</p>
+  </section>
+
+  <section class="wrap shot"><img src="home.png" width="1200" height="850" loading="lazy" alt="Wordex'in ana sayfası: 26 yeni kelime ilk sorusunu bekliyor, altında kelimelerin durumu ve zorlanılan kelimeler var."></section>
+</main>
+<footer><div class="wrap"><p class="end">Wordex henüz herkese açık değil.</p><p>Uygulama geliştiriliyor. Bu sayfadaki örnek tarayıcında çalışır, hiçbir şey kaydetmez.</p></div></footer>
+<script src="demo.js"></script>
+</body>
+</html>
